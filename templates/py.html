@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Гид</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; color: #333; padding: 20px; }
+        .card { max-width: 600px; margin: 0 auto; background: #fff; padding: 25px; border-radius: 12px; border-top: 5px solid #3776ab; }
+        h1, h3 { color: #3776ab; }
+        img { max-width: 100%; border-radius: 8px; }
+
+        .feedback-area { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; }
+        .submit-btn { margin-top: 10px; background: #3776ab; color: #fff; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Python</h1>
+
+            <h3>Почему выбирают Python?</h3>
+            <ul>
+             Python - это популярный высокоуровневый язык программирования общего назначения,
+             известный своим простым синтаксисом, читаемостью кода и универсальностью.
+             Он используется для создания веб-приложений, анализа данных, машинного обучения,
+             автоматизации процессов и написания сценариев.
+
+            </ul>
+            <img src="{{url_for('static', filename='3d-nft-icon-developer-male-illustration_629802-6.avif') }}" width="300">
+
+            <h3>факты:</h3>
+            <ul>
+            - Python изначально был хобби-проектом. В декабре 1989 года Гвидо ван Россум думал, чем
+            занять себя в последнюю неделю перед рождеством, и решил создать новый язык
+            программирования, который мог бы заменить собой язык ABC.
+            </ul>
+            <ul>
+             - Несмотря на то, что в 2021 году Python отпраздновал своё 30-летие (первая его полноценная
+             версия вышла в феврале 1991), он продолжает обновляться и по данным на сентябрь 2022 года
+             возглавляет рейтинг самых популярных языков программирования в мире.
+            </ul>
+            <ul>
+            - Python работает не только на Земле, но и на Марсе: он используется в марсоходе, созданном NASA.
+            </ul>
+            <ul>
+            - Python работает практически везде, от смартфонов до
+            серверов, с разными операционными системами, от Windows, Linux и MacOS до Symbian и
+            Android.
+             </ul>
+             - Python довольно прост для изучения, начинать учиться программированию часто рекомендуют
+             именно с него.В этом вам может помочь курс "GeekBrains".
+             <ul>
+            <a href="https://gb.ru/">
+             <img src="{{ url_for('static', filename='GeekBrains.png') }}" width="300">
+            </a>
+            </ul>
+            <div class="input-container">
+            <h3>Оставить отзыв:</h3>
+            <form action="http://localhost:5000/api/add_comment" method="POST">
+            <textarea name="comment" class="feedback-area" placeholder="Напишите, что вы думаете о Python..." required></textarea>
+            <button type="submit" class="submit-btn">Отправить отзыв</button>
+            </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
